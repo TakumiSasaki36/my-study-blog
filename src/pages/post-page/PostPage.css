@@ -1,0 +1,101 @@
+/* =========
+   Page Layout
+   ========= */
+.posts-page {
+    padding: 28px 16px 48px;
+    box-sizing: border-box;
+}
+
+.posts-page__inner {
+    width: 100%;
+    max-width: 1120px;
+    margin: 0 auto;
+}
+
+/* Toolbar の下に余白 */
+.posts-page__inner > .posts-toolbar {
+    margin-bottom: 16px;
+}
+
+/* 左ツリー + 右一覧 */
+.posts-page__layout {
+    display: grid;
+    grid-template-columns: 320px 1fr;
+    gap: 18px;
+    align-items: start;
+}
+
+/* =========
+   Right List
+   ========= */
+.posts-page__list {
+    display: grid;
+    gap: 14px;
+}
+
+/* =========
+   Card (簡易版)
+   ========= */
+.posts-card {
+    background: #ffffff;
+    border: 1px solid #d8e5dd;
+    border-radius: 14px;
+    box-shadow: 0 6px 18px rgba(12, 28, 22, 0.05);
+    padding: 14px 16px;
+}
+
+.posts-card__path {
+    font-size: 0.85rem;
+    color: #5b7469;
+    font-weight: 600;
+}
+
+.posts-card__title {
+    margin: 8px 0 0;
+    font-size: 1.1rem;
+    font-weight: 800;
+    color: #233a31;
+}
+
+.posts-card__link {
+    color: inherit;
+    text-decoration: none;
+}
+
+.posts-card__link:hover {
+    text-decoration: underline;
+}
+
+.posts-card__meta {
+    margin-top: 8px;
+    color: #6b8278;
+    font-size: 0.86rem;
+    display: flex;
+    gap: 10px;
+}
+
+/* =========
+   Pagination
+   ========= */
+.posts-page__pagination {
+    margin-top: 18px;
+    display: flex;
+    justify-content: center;
+}
+
+/* =========
+   Responsive
+   ========= */
+@media (max-width: 900px) {
+    .posts-page__layout {
+        grid-template-columns: 1fr;
+    }
+
+  /* モバイルではツリーを上に */
+    .posts-page__layout > aside {
+        order: 0;
+    }
+    .posts-page__layout > main {
+        order: 1;
+    }
+}

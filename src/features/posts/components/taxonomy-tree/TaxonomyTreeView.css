@@ -1,0 +1,60 @@
+.taxonomy-tree {
+    background: #fff;
+    border: 1px solid #d8e5dd;
+    border-radius: 14px;
+    box-shadow: 0 6px 18px rgba(12, 28, 22, 0.05);
+    padding: 10px;
+}
+
+.taxonomy-tree__list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.taxonomy-tree__list--child {
+    margin-left: 16px;
+    padding-left: 10px;
+    border-left: 1px solid #e3ece7;
+}
+
+.taxonomy-tree__row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 6px;
+    border-radius: 10px;
+}
+
+.taxonomy-tree__row.is-selected {
+    background: #e8f1ec;
+    border: 1px solid #cfe0d7;
+}
+
+.taxonomy-tree__chevron {
+    width: 28px;
+    height: 28px;
+    border: 1px solid #d8e5dd;
+    border-radius: 8px;
+    background: #fff;
+    cursor: pointer;
+    color: #2f4a40;
+}
+
+.taxonomy-tree__chevron-spacer {
+    width: 28px;
+    height: 28px;
+}
+
+.taxonomy-tree__label {
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    text-align: left;
+    font-weight: 700;
+    color: #234035;
+    padding: 2px 4px;
+}
+.taxonomy-tree__label:hover {
+    text-decoration: underline;
+}

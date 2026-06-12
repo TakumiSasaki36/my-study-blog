@@ -1,0 +1,35 @@
+.related-posts {
+    margin-top: 30px;
+    border-top: 1px solid #e3ece7;
+    padding-top: 18px;
+}
+
+.related-posts__header {
+    margin-bottom: 12px;
+}
+
+.related-posts__title {
+    margin: 0;
+    color: #173d2f;
+    font-size: 1.2rem;
+    font-weight: 900;
+}
+
+.related-posts__subtitle {
+    margin: 6px 0 0;
+    color: #5b7469;
+    font-size: 0.9rem;
+    line-height: 1.6;
+}
+
+.related-posts__grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+}
+
+@media (max-width: 900px) {
+    .related-posts__grid {
+        grid-template-columns: 1fr;
+    }
+}

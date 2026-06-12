@@ -1,0 +1,154 @@
+# Bernoulli 分布と二項分布
+
+## Bernoulli 分布
+
+<div className="mdx-box mdx-box--definition">
+    <div className="mdx-box__title">Definition 1.1 (Bernoulli 試行)</div>
+    <div className="mdx-box__body">
+        <p>
+            確率空間 $(\Omega, F, \mathbb{P})$ 上の $\{0, 1\}$ に値をとる確率変数列
+            $$\{X_n\}_{n \in \mathbb{N}}$$
+            が <strong>Bernoulli 試行</strong> であるとは，ある $p \in [0, 1]$ が存在して，任意の $k \in \mathbb{N}$，
+            任意の $n_1, \cdots, n_k \in \mathbb{N} (n_i$ $\neq n_j$ if $i \neq j)$， 任意の $x_1, \cdots, x_k$ $\in$ $\{0, 1 \}$
+            に対して
+        </p>
+        <p>
+            $$
+                \mathbb{P}(X_{n_1} = x_1, \cdots, X_{n_k} = x_k) = \prod_{i = 1}^k p^{x_i}(1 - p)^{1 - x_i}
+            $$
+        </p>
+        <p>が成り立つことをいう．すなわち，</p>
+        <ol className="mdx-enum">
+            <li>$X_n \in \{ 0, 1 \}$ for all $n \in \mathbb{N}$ (二値性)</li>
+            <li>$\mathbb{P}(X_n = 1) = p$，$\mathbb{P}(X_n = 0) = 1 - p$ for all $n \in \mathbb{N}$ (定常性)</li>
+            <li>任意の $i, j \in \mathbb{N}, i \neq j$ に対して，$X_i$ と $X_j$ は独立 (独立性)</li>
+        </ol>
+        <p>が成り立つことをいう．</p>
+    </div>
+</div>
+
+確率変数 $X$ が成功確率 $p \in [0,1]$ の Bernoulli 試行であるとする：
+
+$$
+\mathbb{P}(X=1)=p,\quad \mathbb{P}(X=0)=1-p =: q \tag{1.1}
+$$
+
+このとき次が成り立つ：
+
+<div className="mdx-box mdx-box--definition">
+    <div className="mdx-box__title">Proposition 1.1</div>
+        <div className="mdx-box__body">
+            <p>(1.1) は確率変数 $X$ の確率分布である．</p>
+            <div className="mdx-proof-inline">
+                <div className="mdx-proof-inline__head">
+                    <span className="mdx-proof-inline__badge">Proof</span>
+                    <span className="mdx-proof-inline__label">(Proposition 1.1)</span>
+            </div>
+
+            <p>
+                明白である．
+                <span className="mdx-proof__qed">□</span>
+            </p>
+        </div>
+    </div>
+</div>
+
+Proposition 1.1 に基づき，次のように定義する： 
+
+<div className="mdx-box mdx-box--definition">
+    <div className="mdx-box__title">Definition 1.2 (Bernoulli 分布)</div>
+    <div className="mdx-box__body">
+        <p>
+            確率関数 $(1.1)$ に従う確率変数 $X$ を <strong>Bernoulli 分布</strong> といい，
+            $X \sim \mathrm{Be}(n, p)$ と記すことにする．
+        </p>
+    </div>
+</div>
+
+### 期待値と分散
+Bernoulli 分布の期待値，分散については以下が成り立つことは明らかであろう：
+
+<div className="mdx-box mdx-box--definition">
+    <div className="mdx-box__title">Proposition 1.2</div>
+    <div className="mdx-box__body">
+        <p>
+            $$
+            \mathbb{E}[X]=p,\qquad \mathrm{Var}(X)=p(1-p).
+            $$
+        </p>
+    </div>
+</div>
+
+## 二項分布
+
+独立な Bernoulli 試行 $X_1,\dots,X_n$（成功確率 $p$，失敗確率 $q = 1 - p$）の和
+
+$$
+S_n=\sum_{i=1}^{n} X_i \tag{1.2}
+$$
+
+について考える．$S_n = k (k = 0, 1, \cdots, n)$ となる確率は
+
+$$
+\mathbb{P}(S_n=k)=\binom{n}{k}p^k(1-p)^{n-k},\quad k=0,1,\dots,n. \tag{1.3}
+$$
+
+である．$(1.2), (1.3)$ について，次の命題が成立する：
+
+<div className="mdx-box mdx-box--definition">
+    <div className="mdx-box__title">Proposition 1.3</div>
+    <div className="mdx-box__body">
+        <p>(1.3) は確率変数 $S_n$ の確率関数である．</p>
+    </div>
+</div>
+
+Proposition 1.3 に基づき，以下を定義する：
+
+<div className="mdx-box mdx-box--definition">
+    <div className="mdx-box__title">Definition 1.3 (二項分布)</div>
+    <div className="mdx-box__body">
+        <p>確率関数 $(1.3)$ に従う確率変数 $X$ を <strong>二項分布</strong> といい，$X \sim \mathrm{Bin}(n, p)$ と記すことにする．</p>
+    </div>
+</div>
+
+二項分布の期待値，分散については以下が成立する：
+
+<div className="mdx-box mdx-box--definition">
+    <div className="mdx-box__title">Proposition 1.4</div>
+        <div className="mdx-box__body">
+            <p>確率変数 $X$ が二項分布 $\mathrm{Bi}(n,p)$ に従うとすると，次が成り立つ：</p>
+
+                $$
+                \mathbb{E}[X]=np,\qquad \mathrm{Var}(X)=npq \tag{1.3}
+                $$
+
+            <div className="mdx-proof-inline">
+                <div className="mdx-proof-inline__head">
+                    <span className="mdx-proof-inline__badge">Proof</span>
+                    <span className="mdx-proof-inline__label">(Proposition 1.2)</span>
+            </div>
+
+            <p>
+                $X \sim \mathrm{{Bin}}(n,p)$ とする．このとき
+                $X=\sum_{i=1}^{n}X_i$ と書けて，$X_1,\dots,X_n$ は独立な
+                $\mathrm{{Be}}(p)$ に従う．
+            </p>
+
+            <p>
+                まず期待値の線形性より，
+                $$ \mathbb{{E}}[X]=\sum_{i=1}^{n}\mathbb{{E}}[X_i]=\sum_{i=1}^{n}p=np$$
+                が成り立つ．
+            </p>
+
+            <p>
+                次に独立性から分散の加法性が成り立ち，
+                $$ \mathrm{{Var}}(X)=\sum_{i=1}^{n}\mathrm{{Var}}(X_i)=\sum_{i=1}^{n}p(1-p)=np(1-p). $$
+                ここで $q=1-p$ とおけば $\mathrm{{Var}}(X)=npq$ を得る．
+                <span className="mdx-proof__qed">□</span>
+            </p>
+        </div>
+    </div>
+</div>
+
+## 参考
+- 定義／性質／簡単な証明

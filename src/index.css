@@ -1,0 +1,187 @@
+:root {
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    Roboto, "Helvetica Neue", Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  /* レイアウト幅 */
+  --content-width: 980px;
+
+  /* =========================
+     Color Theme (Green)
+     ========================= */
+
+  /* body（全体背景） */
+  --color-body-bg: #f8fffb;
+  --color-body-text: #052e16;
+  --color-body-text-muted: #166534;
+
+  /* header/footer（濃い緑） */
+  --color-shell-bg: #14532d;
+  --color-shell-border: #166534;
+  --color-shell-text: #f0fdf4;
+  --color-shell-text-muted: #bbf7d0;
+  --color-shell-link-hover-bg: rgba(240, 253, 244, 0.12);
+
+  /* コンテンツカード */
+  --color-surface: #ffffff;
+  --color-surface-border: #d1fae5;
+
+  /* アクセント */
+  --color-primary: #166534;
+  --color-primary-hover: #14532d;
+  --color-accent: #16a34a;
+
+  /* 影 */
+  --shadow-sm: 0 1px 2px rgba(2, 44, 34, 0.08);
+  --shadow-md: 0 8px 24px rgba(2, 44, 34, 0.08);
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  min-height: 100%;
+  width: 100%;
+}
+
+body {
+  background: var(--color-body-bg);
+  color: var(--color-body-text);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+
+/* MDX box */
+.mdx-box {
+  border: 1px solid #d8e5dd;
+  border-radius: 14px;
+  background: #ffffff;
+  box-shadow: 0 6px 18px rgba(12, 28, 22, 0.05);
+  padding: 14px 16px;
+  margin: 16px 0;
+}
+
+.mdx-box__title {
+  font-weight: 900;
+  color: #173d2f;
+  margin-bottom: 8px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.mdx-box__body {
+  color: #233a31;
+  line-height: 1.85;
+}
+
+/* 種類別 */
+.mdx-box--definition {
+  border-left: 6px solid #2f6d56;
+  background: #f3faf6;
+}
+
+/* Proof box */
+.mdx-box--proof {
+  border-left: 6px solid #5a6f66;
+  background: #f7faf9;
+}
+
+.mdx-box--proof .mdx-box__title {
+  color: #2a3a34;
+}
+
+/* 見出しに "Proof" バッジ */
+.mdx-box__badge {
+  display: inline-flex;
+  align-items: center;
+  font-size: 0.78rem;
+  font-weight: 900;
+  padding: 3px 8px;
+  border-radius: 999px;
+  border: 1px solid #cfe0d7;
+  background: #eef5f1;
+  color: #245f4a;
+}
+
+/* 終了記号 □ */
+.mdx-proof__qed {
+  display: inline-block;
+  margin-left: 6px;
+  font-weight: 900;
+}
+
+/* Proposition / Definition の中に入る Proof 用 */
+.mdx-proof-inline {
+  margin-top: 14px;
+  padding: 14px 14px;
+  border-top: 1px dashed #cfe0d7;
+  background: #f7faf9;
+  border-radius: 12px;
+}
+
+.mdx-proof-inline__head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.mdx-proof-inline__badge {
+  display: inline-flex;
+  align-items: center;
+  font-size: 0.78rem;
+  font-weight: 900;
+  padding: 3px 8px;
+  border-radius: 999px;
+  border: 1px solid #cfe0d7;
+  background: #eef5f1;
+  color: #245f4a;
+}
+
+.mdx-proof-inline__label {
+  font-weight: 800;
+  color: #2a3a34;
+  font-size: 0.9rem;
+}
+
+.mdx-proof-inline .mdx-proof__qed {
+  float: right;
+  margin-left: 8px;
+  font-weight: 900;
+}
+
+.mdx-enum {
+  margin: 8px 0 0;
+  padding-left: 2.5rem; /* ← ここでインデント調整 */
+}
+
+.mdx-enum > li {
+  margin: 6px 0;
+  line-height: 1.8;
+}
+/* =========================
+   KaTeX（数式）のモバイル対応
+   幅の広い別行立て数式はページ全体を横に広げず、
+   数式ブロック内だけ横スクロールさせる
+   ========================= */
+.katex-display {
+  overflow-x: auto;
+  overflow-y: hidden;
+  max-width: 100%;
+  padding: 2px 0; /* スクロールバーで数式が切れないための余白 */
+}

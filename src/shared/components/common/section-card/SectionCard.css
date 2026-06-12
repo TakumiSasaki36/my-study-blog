@@ -1,0 +1,36 @@
+.section-card {
+    background: #fff;
+    border: 1px solid #d8e5dd;
+    border-radius: 16px;
+    box-shadow: 0 8px 22px rgba(12, 28, 22, 0.06);
+    padding: 28px 24px;
+}
+
+.section-card + .section-card {
+    margin-top: 24px;
+}
+
+.section-card__header {
+    text-align: center;
+    margin-bottom: 18px;
+}
+
+.section-card__title {
+    margin: 0;
+    font-size: 1.9rem;
+    font-weight: 800;
+    color: #173d2f;
+    letter-spacing: 0.02rem;
+}
+
+.section-card__description {
+    margin: 10px auto 0;
+    max-width: 760px;
+    color: #4c6459;
+    font-size: 0.95rem;
+    line-height: 1.75;
+}
+
+.section-card__body {
+    margin-top: 14px;
+}

@@ -1,0 +1,125 @@
+.post-detail {
+    padding: 28px 16px 64px;
+    box-sizing: border-box;
+}
+
+.post-detail__inner {
+    width: 100%;
+    max-width: 980px;
+    margin: 0 auto;
+
+    background: #ffffff;
+    border: 1px solid #d8e5dd;
+    border-radius: 16px;
+    box-shadow: 0 8px 22px rgba(12, 28, 22, 0.06);
+
+    padding: 24px 22px;
+}
+
+.post-detail__breadcrumb {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    align-items: center;
+    color: #587166;
+    font-size: 0.88rem;
+    font-weight: 600;
+}
+
+.post-detail__crumb {
+    color: inherit;
+    text-decoration: none;
+}
+
+.post-detail__crumb:hover {
+    text-decoration: underline;
+}
+
+.post-detail__sep {
+    margin: 0 6px;
+    opacity: 0.7;
+}
+
+.post-detail__meta {
+    margin-top: 10px;
+    color: #6b8278;
+    font-size: 0.9rem;
+    display: flex;
+    gap: 10px;
+}
+
+.post-detail__content {
+    margin-top: 18px;
+    color: #233a31;
+    line-height: 1.9;
+}
+
+.post-detail__content h1,
+.post-detail__content h2,
+.post-detail__content h3 {
+    color: #173d2f;
+    margin-top: 1.2em;
+}
+
+.post-detail__content a {
+    color: #245f4a;
+}
+
+.post-detail__pdfs {
+    margin-top: 28px;
+    border-top: 1px solid #e3ece7;
+    padding-top: 18px;
+}
+
+.post-detail__section-title {
+    margin: 0;
+    color: #173d2f;
+    font-size: 1.2rem;
+    font-weight: 900;
+}
+
+.post-detail__pdf-list {
+    margin: 12px 0 0;
+    padding-left: 1.2rem;
+}
+
+.post-detail__pdf-item {
+    margin-top: 10px;
+}
+
+.post-detail__pdf-link {
+    color: #245f4a;
+    font-weight: 800;
+    text-decoration: none;
+}
+
+.post-detail__pdf-link:hover {
+    text-decoration: underline;
+}
+
+.post-detail__pdf-embed {
+    margin-top: 10px;
+    width: 100%;
+    height: 720px;
+    border: 0;
+    border-radius: 12px;
+}
+
+.post-detail__notfound h2 {
+    margin: 0;
+    color: #173d2f;
+    font-size: 1.4rem;
+    font-weight: 900;
+}
+
+.post-detail__back {
+    display: inline-block;
+    margin-top: 10px;
+    color: #245f4a;
+    font-weight: 800;
+    text-decoration: none;
+}
+
+.post-detail__back:hover {
+    text-decoration: underline;
+}
